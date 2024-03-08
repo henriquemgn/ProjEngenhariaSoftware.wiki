@@ -21,3 +21,15 @@ Componentes do Grupo:
 [5. Visão de Desenvolvimento](https://github.com/henriquemgn/ProjEngenhariaSoftware/wiki/5-%E2%80%90-Vis%C3%A3o-de-Desenvolvimento-%E2%80%90-Diagrama-de-Pacotes-e-Diagrama-de-COmponentes)
 
 [6. Visão Física](https://github.com/henriquemgn/ProjEngenhariaSoftware/wiki/6-%E2%80%90-Vis%C3%A3o-F%C3%ADsica-%E2%80%90-Diagrama-de-Deployment)
+
+
+[ ] Diagrama de Casos de Uso
+[ ] Estórias do Usuário
+[ ] Diagrama de Classes de Dominio 
+[ ] Diagrama de Estados
+[ ] Diagrama de Sequencia
+[ ] Diagrama de Comunicação 
+[ ] Diagrama de Atividades
+[ ] Diagrama de Pacotes 
+[ ] Diagrama de COmponentes
+[ ] Diagrama de Deployment
