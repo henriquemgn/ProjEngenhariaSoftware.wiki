@@ -9,7 +9,7 @@ Componentes do Grupo:
 - Pedro Machado Gomes Caixeta
 	- RA: 10314309 
 
-[Link para o vídeo](https://github.com/henriquemgn/ProjEngenhariaSoftware/wiki) com a proposta.
+[Link para o vídeo](https://www.youtube.com/watch?v=QEvDI-L1rcw) com a proposta.
 
 
 # Sumário
