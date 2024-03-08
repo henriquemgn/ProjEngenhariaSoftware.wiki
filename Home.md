@@ -31,7 +31,7 @@ Componentes do Grupo:
 - [ ] Estórias do Usuário
 - [ ] Diagrama de Classes de Domínio 
 - [ ] Diagrama de Estados
-- [ ] Diagrama de Sequencia
+- [ ] Diagrama de Sequência
 - [ ] Diagrama de Comunicação 
 - [ ] Diagrama de Atividades
 - [ ] Diagrama de Pacotes 
