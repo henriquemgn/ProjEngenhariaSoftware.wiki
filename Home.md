@@ -9,6 +9,7 @@ Componentes do Grupo:
 - Pedro Machado Gomes Caixeta
 	- RA: 10314309 
 
+[https://github.com/henriquemgn/ProjEngenhariaSoftware/wiki](Link para o vídeo) com a proposta.
 
 [1. Jornada do Usuário](https://github.com/henriquemgn/ProjEngenhariaSoftware/wiki/1-%E2%80%90-Jornada-De-Usu%C3%A1rio)
 
