@@ -23,13 +23,14 @@ Componentes do Grupo:
 [6. Visão Física](https://github.com/henriquemgn/ProjEngenhariaSoftware/wiki/6-%E2%80%90-Vis%C3%A3o-F%C3%ADsica-%E2%80%90-Diagrama-de-Deployment)
 
 
+### 20/03
 - [ ] Diagrama de Casos de Uso 
 - [ ] Estórias do Usuário
-- [ ] Diagrama de Classes de Dominio 
+- [ ] Diagrama de Classes de Domínio 
 - [ ] Diagrama de Estados
 - [ ] Diagrama de Sequencia
 - [ ] Diagrama de Comunicação 
 - [ ] Diagrama de Atividades
 - [ ] Diagrama de Pacotes 
-- [ ] Diagrama de COmponentes
+- [ ] Diagrama de Componentes
 - [ ] Diagrama de Deployment
