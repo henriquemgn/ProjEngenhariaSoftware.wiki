@@ -4,7 +4,7 @@
 ### Eu como estudante, preciso encontrar um imóvel na plataforma para alugar sozinho.
 
 Considero está história atendida se:
-- For possível filtrar imóveis por local, proximidade a universidades, proximidade ao metrô, tamanho (m²), preço, proximidade a serviços (mercados, - restaurantes, hospitais, etc)
+- For possível filtrar imóveis por local, proximidade a universidades, proximidade ao metrô, tamanho (m²), preço, proximidade a serviços (mercados, restaurantes, hospitais, etc)
 - For possível visualizar todos os imóveis disponíveis na plataforma
 - For possível visualizar os imóveis de acordo com os resultados dos meus filtros
 - For possível selecionar um imóvel e visualizar seus detalhes - tamanho, preço, local
