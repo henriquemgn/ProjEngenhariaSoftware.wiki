@@ -5,6 +5,8 @@
 
 # Diagrama de Estados
 
-## Cliente Adquire Um Imóvel
+## Usuário Adquire Um Imóvel
 ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/8922b3f6-5f97-48ae-9e32-9e02aa5f9e7a)
 
+## Usuário Seleciona Filtro
+![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/74ce7cbe-4122-4c1d-9f4a-e6a4c5abb430)
