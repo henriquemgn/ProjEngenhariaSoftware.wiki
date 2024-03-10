@@ -10,3 +10,6 @@
 
 ## Usuário Seleciona Filtro
 ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/74ce7cbe-4122-4c1d-9f4a-e6a4c5abb430)
+
+## Usuário Cria Anúncio
+![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/56d07623-f131-4c78-b2c9-063173e76985)
