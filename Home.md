@@ -30,7 +30,7 @@ Componentes do Grupo:
 - [ ] Diagrama de Casos de Uso 
 - [X] Estórias do Usuário
 - [X] Diagrama de Classes de Domínio 
-- [ ] Diagrama de Estados
+- [X] Diagrama de Estados
 - [ ] Diagrama de Sequência
 - [ ] Diagrama de Comunicação 
 - [ ] Diagrama de Atividades
