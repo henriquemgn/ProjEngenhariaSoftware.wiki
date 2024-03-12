@@ -28,8 +28,8 @@ Componentes do Grupo:
 
 ### 20/03
 - [ ] Diagrama de Casos de Uso 
-- [ ] Estórias do Usuário
-- [ ] Diagrama de Classes de Domínio 
+- [X] Estórias do Usuário
+- [X] Diagrama de Classes de Domínio 
 - [ ] Diagrama de Estados
 - [ ] Diagrama de Sequência
 - [ ] Diagrama de Comunicação 
