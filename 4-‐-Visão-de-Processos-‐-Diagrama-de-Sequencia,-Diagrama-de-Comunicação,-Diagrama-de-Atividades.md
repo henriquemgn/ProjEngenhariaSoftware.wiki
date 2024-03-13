@@ -3,6 +3,9 @@
 ## Diagrama de Sequencia
 
 ## Diagrama de Comunicação
+| Usuário Cria Anúncio |
+|----------------------|
+| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/ce42372b-b83e-4fee-9da9-b27bf0cde281) |
 
 ## Diagrama de Atividades
 
