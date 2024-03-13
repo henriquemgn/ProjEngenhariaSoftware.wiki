@@ -5,7 +5,7 @@ Componentes do Grupo:
 - Gabriel de França Marques	
 	- RA: 10395270
 - Henrique Magno dos Santos
-	- RA: nãoseidepoisvejo
+	- RA: 10335286
 - Pedro Machado Gomes Caixeta
 	- RA: 10314309 
 
