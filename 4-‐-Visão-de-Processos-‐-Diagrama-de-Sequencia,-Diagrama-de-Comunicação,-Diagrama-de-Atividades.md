@@ -7,9 +7,14 @@
 |![SequenceDiagramEstudante drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/07a702df-fdc0-46ec-8d35-04143a9d5b5a) | ![SequenceDIagramProprietário drawio(1)](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/bdcb64d0-bf99-44b1-8b28-d00101534925) |
 
 ## Diagrama de Comunicação
-| Usuário Cria Anúncio |
+| Estudante |
 |----------------------|
-| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/ce42372b-b83e-4fee-9da9-b27bf0cde281) |
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/4f2b0505-f89d-471e-b92b-7a0d28d939f9) |
+
+| Proprietário |
+|--------------|
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/7394fd42-8543-4135-997f-2b0e9728b9fe)|
+
 ***
 ## Diagrama de Atividades
 
