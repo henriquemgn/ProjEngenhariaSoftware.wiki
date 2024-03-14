@@ -2,6 +2,10 @@
 
 ## Diagrama de Sequencia
 
+| Diagrama do Estudante | Diagrama do Proprietário |
+|-----------------------|---------------------------|
+|![SequenceDiagramEstudante drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/07a702df-fdc0-46ec-8d35-04143a9d5b5a) | ![SequenceDIagramProprietário drawio(1)](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/bdcb64d0-bf99-44b1-8b28-d00101534925) |
+
 ## Diagrama de Comunicação
 | Usuário Cria Anúncio |
 |----------------------|
