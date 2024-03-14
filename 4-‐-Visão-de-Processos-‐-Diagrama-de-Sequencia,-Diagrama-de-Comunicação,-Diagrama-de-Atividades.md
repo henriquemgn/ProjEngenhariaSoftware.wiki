@@ -1,5 +1,5 @@
 # Visão De Processos
-
+***
 ## Diagrama de Sequencia
 
 | Diagrama do Estudante | Diagrama do Proprietário |
@@ -10,7 +10,7 @@
 | Usuário Cria Anúncio |
 |----------------------|
 | ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/ce42372b-b83e-4fee-9da9-b27bf0cde281) |
-
+***
 ## Diagrama de Atividades
 
 | Estudante Busca Imóvel e Adiciona aos Favoritos | Estudante Requisita Manutenção |
