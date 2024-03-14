@@ -93,3 +93,31 @@ Considero essa estória atendida se:
 
 Considero essa estória atendida se:
 - For possível selecionar meu anúncio e destacá-lo
+
+# Corretor gerencia visitas a imóveis
+### Eu como corretor, quero gerenciar visitas a imóveis em nome do proprietário
+
+Considero essa estória atendida se:
+For possível pré-determinar datas disponíveis para visitas
+For possível receber notificações de solicitações de visitas aos imóveis
+For possível visualizar as solicitações
+For possível visualizar o perfil do usuário que solicitou
+For possível visualizar a data que o usuário solicitou
+For possível confirmar ou negar visita
+
+# Corretor gerencia portfólio de imóveis
+### Eu como corretor, quero criar e gerenciar um portfólio de imóveis com quais estou trabalhando
+
+Considero essa estória atendida se:
+For possível adicionar imóveis listados ao meu portfólio
+For possível remover imóveis do meu portfólio
+For possível criar anúncios direto no meu portfólio
+For possível acessar todas as informaçẽos dos imóveis no meu portfólio
+
+# Corretor impulsiona seu perfil
+### Eu como corretor, quero promover meu perfil para aumentar meu alcance e conseguir mais clientes
+
+Considero essa estória atendida se:
+For possível realizar uma assinatura na plataforma que me permite promover meu perfil
+
+
