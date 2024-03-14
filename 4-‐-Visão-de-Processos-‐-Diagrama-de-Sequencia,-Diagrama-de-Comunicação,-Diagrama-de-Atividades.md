@@ -13,7 +13,7 @@
 
 | Proprietário |
 |--------------|
-|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/ab69084c-81d3-4886-9bcf-30177d864b76)|
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/c85e72b7-451b-4563-9dc9-9aea8bf2ea7a)|
 
 ***
 ## Diagrama de Atividades
