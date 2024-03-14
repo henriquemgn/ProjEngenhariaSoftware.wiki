@@ -1,7 +1,6 @@
 # Diagrama de Classes
 
-![dgclasses drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/60948786/4dab2512-5730-4845-85ef-1305058d5741)
-
+![dgclasses drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/60948786/614668b7-9784-4d60-8e12-da9ce538b752)
 
 # Diagrama de Estados
 
