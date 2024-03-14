@@ -23,6 +23,32 @@ Considero está história atendida se:
 - For possível visualizar informações do proprietário
 - For possível acessar o anúncio original, se o anúncio foi feito em outra plataforma
 
+# Estudante recebe recomendações
+### Eu como estudante, quero receber recomendações personalizadas de imóveis que se encaixem em meu perfil.
+
+Considero essa estória atendida se:
+- For possível adicionar minhas informações de contato na plataforma
+- For possível preencher minhas preferências em relação a imóveis (tamanho, local, proximidade a universidade, etc)
+- For possível receber informações sobre imóveis que se encaixem em minhas preferências por meio de e-mail ou mensagem de texto.
+
+# Estudante solicita visita
+### Eu como estudante, preciso agendar uma visita a um imóvel que me interessou.
+
+Considero essa estória atendida se:
+- For possível, pela plataforma, expressar meu interesse em agendar uma visita
+- For possível selecionar datas em que tenho disponibilidade
+- For possível entrar em contato com o proprietário ou responsável
+- For possível confirmar a visita
+
+# Estudante consulta corretores
+### Eu como estudante, quero encontrar um corretor para me auxiliar em minha busca por um imóvel.
+
+Considero essa estória atendida se:
+- For possível acessar uma página exibindo perfis de corretores cadastrados na plataforma
+- For possível visualizar as informações de cada um deles
+- For possível visualizar informações de contato de cada um deles
+- For possível iniciar um bate-papo com um corretor
+
 
 # Proprietário anuncia imóvel
 
@@ -33,3 +59,37 @@ Considero está história atendida se:
 - For possível adicionar fotos do imóvel
 - For possível alterar o preço
 - For possível selecionar quais informações de contato deixarei visíveis
+
+# Proprietário gerencia solicitação de visita
+### Eu como proprietário, preciso gerenciar solicitações de visitas ao meu imóvel
+
+Considero essa estória atendida se:
+- For possível exibir as datas disponíveis para visitas na página do meu imóvel
+- For possível visualizar todas as solicitações de visita ao meu imóvel
+- For possível visualizar o perfil de quem fez a solicitação
+- For possível visualizar as datas selecionadas pelos usuários
+- For possível negar ou aceitar solicitações
+- For possível contatar quem fez a solicitação
+
+# Proprietário visualiza relatório de desempenho do anúncio
+### Eu como proprietário, quero visualizar o relatório de desempenho de um de meus anúncios
+
+Considero essa estória atendida se:
+- For possível acessar, pelo meu perfil, o relatório
+- For possível visualizar no relatório a quantidade de vezes que o anúncio aparece para usuários
+- For possível visualizar no relatório a quantidade de vezes que o anúncio foi acessado
+- For possível visualizar no relatório quando o anúncio foi acessado
+
+# Proprietário recebe pagamento
+### Eu como proprietário, preciso receber pagamentos dos aluguéis de meus imóveis
+
+Considero essa estória atendida se:
+- For possível associar meu perfil na plataforma com minha conta bancária
+- For possível receber pagamentos feitos por meio da plataforma, com o dinheiro chegando à minha conta
+- For possível receber notificações de quando o pagamento for realizado
+
+# Proprietário destaca um anúncio
+### Eu como proprietário, quero destacar um de meus anúncios para que ele apareça no topo das pesquisas.
+
+Considero essa estória atendida se:
+- For possível selecionar meu anúncio e destacá-lo
