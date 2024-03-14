@@ -13,14 +13,12 @@
 
 ## Diagrama de Atividades
 
-| Proprietário Cria Anúncio | Estudante Agenda Visita | Proprietário Realiza Assinatura |
-|----------------------|-----------------------|----------------------------|
-| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/0e175ebb-045f-48e6-8477-d1d67fbb6318) | ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/edf42363-221e-4dec-a52e-2f9451fa1859) | ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/2885731e-90c4-4a8e-8c12-a936a0c77fd0) |
-
 | Estudante Busca Imóvel e Adiciona aos Favoritos | Estudante Requisita Manutenção |
 |-------------------------------------------------|--------------------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/1b244aa4-d3ee-4518-b07b-779a7f55747d)|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/e8f533b9-e365-47ac-abe6-4a5378adda03)|
 
-
+| Proprietário Cria Anúncio | Estudante Agenda Visita | Proprietário Realiza Assinatura |
+|----------------------|-----------------------|----------------------------|
+| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/0e175ebb-045f-48e6-8477-d1d67fbb6318) | ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/edf42363-221e-4dec-a52e-2f9451fa1859) | ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/2885731e-90c4-4a8e-8c12-a936a0c77fd0) |
 
 
