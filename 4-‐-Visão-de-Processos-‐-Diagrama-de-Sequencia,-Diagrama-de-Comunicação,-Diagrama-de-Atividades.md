@@ -9,11 +9,17 @@
 ## Diagrama de Comunicação
 | Estudante |
 |----------------------|
-|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/b2d33731-24cc-4afd-bc1e-c2772532efb8)|
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/42f28194-3423-4867-92c0-8d87186615bc)|
+
 
 | Proprietário |
 |--------------|
-|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/c85e72b7-451b-4563-9dc9-9aea8bf2ea7a)|
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/316e86b9-2452-4634-8e16-7154d360386f)|
+
+
+| Corretor |
+|----------|
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/8f9fb1aa-7684-49c1-88a3-5d7ef3f9533a)|
 
 ***
 ## Diagrama de Atividades
