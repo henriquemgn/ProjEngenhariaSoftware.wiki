@@ -2,9 +2,18 @@
 ***
 ## Diagrama de Sequencia
 
-| Diagrama do Estudante | Diagrama do Proprietário |
-|-----------------------|---------------------------|
-|![SequenceDiagramEstudante drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/07a702df-fdc0-46ec-8d35-04143a9d5b5a) | ![SequenceDIagramProprietário drawio(1)](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/bdcb64d0-bf99-44b1-8b28-d00101534925) |
+| Diagrama do Corretor |
+|----------------------|
+|![diagramaSequenciaCorretor](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/a0ec2f1a-fae6-41d4-b664-dcefa3006fcf) |
+
+| Diagrama do Estudante |
+|-----------------------|
+|![diagramaSequenciaEstudante](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/b850e1d0-5f5e-47d5-9452-47faa3735a3b)|
+
+
+| Diagrama do Proprietário |
+|--------------------------|
+|![diagramaSequenciaProprietario](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/89ce9c73-6864-47b4-a0c8-5037537a6c95)|
 
 ## Diagrama de Comunicação
 | Estudante |
