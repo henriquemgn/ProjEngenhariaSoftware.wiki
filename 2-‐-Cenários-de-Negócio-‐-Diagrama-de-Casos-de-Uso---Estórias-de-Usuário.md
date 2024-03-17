@@ -1,4 +1,6 @@
-![caso-de-uso-oficial](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/b09092ff-b790-47c7-adc4-38f197d4b1e1)
+
+![caso-de-uso-oficial](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/da70d200-2d4c-43e0-b228-26c5dab55b8a)
+
 
 # Estudante busca imóvel individual
 ### Eu como estudante, preciso encontrar um imóvel na plataforma para alugar sozinho.
