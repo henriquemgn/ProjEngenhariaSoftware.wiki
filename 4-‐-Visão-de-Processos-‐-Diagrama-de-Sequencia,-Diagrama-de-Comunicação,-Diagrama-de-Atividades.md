@@ -37,8 +37,16 @@
 |-------------------------------------------------|--------------------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/1b244aa4-d3ee-4518-b07b-779a7f55747d)|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/e8f533b9-e365-47ac-abe6-4a5378adda03)|
 
-| Estudante Agenda Visita | Proprietário Cria Anúncio | Proprietário Realiza Assinatura |
+| Estudante Agenda Visita | Proprietário Cria Anúncio | Usuário Realiza Assinatura |
 |----------------------|-----------------------|----------------------------|
-|  ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/edf42363-221e-4dec-a52e-2f9451fa1859)  |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/0e175ebb-045f-48e6-8477-d1d67fbb6318)| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/2885731e-90c4-4a8e-8c12-a936a0c77fd0) |
+|  ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/edf42363-221e-4dec-a52e-2f9451fa1859)  |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/0e175ebb-045f-48e6-8477-d1d67fbb6318)| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/82f0f4aa-0f3c-4393-b14b-732b0f6b6aec) |
+
+| Gerenciar assinatura | Consultoria personalizada | Corretor promove imoveis|
+|----------------------|-----------------------|----------------------------|
+|  ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/328723fb-cc80-4cc0-b842-c9dd31489f03)  |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/f2540619-8e33-4cee-bd26-a5c20c985437)| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/dce612a5-3035-4e76-810c-561169c263fb) |
+
+| Estudante recebe recomendacao de imovel | Proprietario responde mensagem |
+|----------------------|-----------------------|
+|  ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/54d5cd95-2d97-4bf4-849c-a1b4fa5a3b85)  |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/f7062885-66bc-49a6-9218-9517801d610e)| ![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/dce612a5-3035-4e76-810c-561169c263fb) |
 
 
