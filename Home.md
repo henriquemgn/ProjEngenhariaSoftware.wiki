@@ -27,13 +27,12 @@ Componentes do Grupo:
 
 
 ### 20/03
-- [ ] Diagrama de Casos de Uso 
+- [X] Diagrama de Casos de Uso 
 - [X] Estórias do Usuário
 - [X] Diagrama de Classes de Domínio 
 - [X] Diagrama de Estados
-- [ ] Diagrama de Sequência
+- [X] Diagrama de Sequência
 - [ ] Diagrama de Comunicação 
-- [ ] Diagrama de Atividades
-- [ ] Diagrama de Pacotes 
-- [ ] Diagrama de Componentes
-- [ ] Diagrama de Deployment
+- [X] Diagrama de Atividades
+- [X] Diagrama de Pacotes 
+- [X] Diagrama de Deployment
