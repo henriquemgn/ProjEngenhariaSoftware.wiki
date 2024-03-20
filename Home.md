@@ -32,7 +32,7 @@ Componentes do Grupo:
 - [X] Diagrama de Classes de Domínio 
 - [X] Diagrama de Estados
 - [X] Diagrama de Sequência
-- [ ] Diagrama de Comunicação 
+- [X] Diagrama de Comunicação 
 - [X] Diagrama de Atividades
 - [X] Diagrama de Pacotes 
 - [X] Diagrama de Deployment
