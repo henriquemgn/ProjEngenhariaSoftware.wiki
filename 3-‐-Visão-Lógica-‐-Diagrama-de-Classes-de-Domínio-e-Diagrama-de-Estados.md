@@ -1,3 +1,5 @@
 # Diagrama de Classes
 
-![dgclasses drawio (1)](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/60948786/9561ffeb-99fc-4eba-b9cb-31eedfc40519)
+![dgclasses drawio (2)](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/60948786/f73aa024-9f54-4bb4-9bce-7cda876082a4)
+
+
