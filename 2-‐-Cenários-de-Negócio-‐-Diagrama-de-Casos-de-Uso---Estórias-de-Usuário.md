@@ -1,6 +1,5 @@
 # Diagrama de caso de uso
-
-![caso-de-uso-oficial](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/da70d200-2d4c-43e0-b228-26c5dab55b8a)
+![caso-de-uso-oficial-corrigido drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/56f5d93f-bfd8-452a-a5b8-7ae2dcdbaca3)
 
 
 # Estudante busca imóvel individual
