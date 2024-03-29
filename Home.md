@@ -37,4 +37,4 @@ Componentes do Grupo:
 - [X] Diagrama de Pacotes 
 - [X] Diagrama de Deployment
 
-## Backlog do Projeto
+## Backlog do Projeto no Jira
