@@ -15,13 +15,15 @@ Considero está história atendida se:
 - For possível acessar o anúncio original, se o anúncio foi feito em outra plataforma
 
 
-# Estudante recebe recomendações
-### Eu como estudante, quero receber recomendações personalizadas de imóveis que se encaixem em meu perfil.
+# Estudante gerencia imóvel
+### Eu, como estudante, desejo gerenciar minhas opções de moradia favoritas na plataforma para organizar melhor minha busca e facilitar a decisão de aluguel.
 
 Considero essa estória atendida se:
-- For possível adicionar minhas informações de contato na plataforma
-- For possível preencher minhas preferências em relação a imóveis (tamanho, local, proximidade a universidade, etc)
-- For possível receber informações sobre imóveis que se encaixem em minhas preferências por meio de e-mail ou mensagem de texto.
+- For possível adicionar imóveis a uma lista de favoritos para revisitar rapidamente.
+- For possível agendar visitas aos imóveis diretamente pela plataforma.
+- For possível enviar mensagens diretas ao proprietário do imóvel para esclarecer dúvidas ou negociar detalhes do aluguel.
+- For possível salvar critérios de busca para facilitar futuras pesquisas de imóveis.
+- For possível, após visitar ou alugar, o estudante pode deixar avaliações sobre o imóvel e o processo de locação.
 
 # Estudante solicita visita
 ### Eu como estudante, preciso agendar uma visita a um imóvel que me interessou.
