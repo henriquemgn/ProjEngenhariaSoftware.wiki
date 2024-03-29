@@ -35,7 +35,6 @@ Considero essa estória atendida se:
 - For possível receber confirmação da reserva pendente de aprovação pelo proprietário, garantindo transparência e segurança no processo de locação.
 
 # Proprietário anuncia imóvel
-
 ### Eu como proprietário preciso anunciar um quarto em uma de minhas repúblicas
 
 Considero está história atendida se: 
@@ -44,36 +43,9 @@ Considero está história atendida se:
 - For possível alterar o preço
 - For possível selecionar quais informações de contato deixarei visíveis
 
-# Proprietário gerencia solicitação de visita
-### Eu como proprietário, preciso gerenciar solicitações de visitas ao meu imóvel
+# Proprietário gerencia assinatura
+### Eu, como proprietário, desejo gerenciar minha assinatura na plataforma para acessar recursos que me ajudem a alugar meus imóveis mais rapidamente.
 
 Considero essa estória atendida se:
-- For possível exibir as datas disponíveis para visitas na página do meu imóvel
-- For possível visualizar todas as solicitações de visita ao meu imóvel
-- For possível visualizar o perfil de quem fez a solicitação
-- For possível visualizar as datas selecionadas pelos usuários
-- For possível negar ou aceitar solicitações
-- For possível contatar quem fez a solicitação
-
-# Proprietário visualiza relatório de desempenho do anúncio
-### Eu como proprietário, quero visualizar o relatório de desempenho de um de meus anúncios
-
-Considero essa estória atendida se:
-- For possível acessar, pelo meu perfil, o relatório
-- For possível visualizar no relatório a quantidade de vezes que o anúncio aparece para usuários
-- For possível visualizar no relatório a quantidade de vezes que o anúncio foi acessado
-- For possível visualizar no relatório quando o anúncio foi acessado
-
-# Proprietário recebe pagamento
-### Eu como proprietário, preciso receber pagamentos dos aluguéis de meus imóveis
-
-Considero essa estória atendida se:
-- For possível associar meu perfil na plataforma com minha conta bancária
-- For possível receber pagamentos feitos por meio da plataforma, com o dinheiro chegando à minha conta
-- For possível receber notificações de quando o pagamento for realizado
-
-# Proprietário destaca um anúncio
-### Eu como proprietário, quero destacar um de meus anúncios para que ele apareça no topo das pesquisas.
-
-Considero essa estória atendida se:
-- For possível selecionar meu anúncio e destacá-lo
+- For possível acessar uma área premium específica onde posso gerenciar minha assinatura, visualizando o status atual e opções disponíveis.
+- For possível escolher entre diferentes níveis de pacotes de assinatura, cada um oferecendo um conjunto específico de benefícios e ferramentas, adequados para diferentes necessidades e tipos de proprietários (maior visibilidade dos anúncios ou funcionalidades avançadas de gerenciamento de imóveis).
