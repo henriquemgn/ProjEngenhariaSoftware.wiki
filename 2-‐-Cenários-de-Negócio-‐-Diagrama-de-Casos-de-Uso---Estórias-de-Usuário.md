@@ -3,8 +3,8 @@
 
 
 
-# Estudante busca imóvel individual
-### Eu como estudante, preciso encontrar um imóvel na plataforma para alugar sozinho.
+# Estudante busca imóvel
+### Eu como estudante, preciso encontrar um imóvel na plataforma para alugar.
 
 Considero está história atendida se:
 - For possível filtrar imóveis por local, proximidade a universidades, proximidade ao metrô, tamanho (m²), preço, proximidade a serviços (mercados, restaurantes, hospitais, etc)
@@ -14,17 +14,6 @@ Considero está história atendida se:
 - For possível visualizar informações do proprietário
 - For possível acessar o anúncio original, se o anúncio foi feito em outra plataforma
 
-# Estudante busca imóvel compartilhado
-### Eu como estudante, preciso encontrar um imóvel na plataforma para alugar sozinho.
-
-Considero está história atendida se:
-- For possível selecionar para buscar imóveis compartilhados
-- For possível filtrar imóveis por local, proximidade a universidades, proximidade ao metrô, tamanho (m²), preço, proximidade a serviços (mercados, restaurantes, hospitais, etc)
-- For possível visualizar todos os imóveis disponíveis na plataforma
-- For possível visualizar os imóveis de acordo com os resultados dos meus filtros
-- For possível selecionar um imóvel e visualizar seus detalhes - tamanho, preço, local, quantidade de moradores atual
-- For possível visualizar informações do proprietário
-- For possível acessar o anúncio original, se o anúncio foi feito em outra plataforma
 
 # Estudante recebe recomendações
 ### Eu como estudante, quero receber recomendações personalizadas de imóveis que se encaixem em meu perfil.
