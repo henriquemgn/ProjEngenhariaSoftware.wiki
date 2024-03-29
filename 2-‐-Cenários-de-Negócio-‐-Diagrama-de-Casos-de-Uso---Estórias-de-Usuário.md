@@ -25,24 +25,14 @@ Considero essa estória atendida se:
 - For possível salvar critérios de busca para facilitar futuras pesquisas de imóveis.
 - For possível, após visitar ou alugar, o estudante pode deixar avaliações sobre o imóvel e o processo de locação.
 
-# Estudante solicita visita
-### Eu como estudante, preciso agendar uma visita a um imóvel que me interessou.
+# Estudante reserva imóvel
+### Eu, como estudante, desejo reservar imóveis na plataforma para assegurar minha moradia de forma eficiente e segura.
 
 Considero essa estória atendida se:
-- For possível, pela plataforma, expressar meu interesse em agendar uma visita
-- For possível selecionar datas em que tenho disponibilidade
-- For possível entrar em contato com o proprietário ou responsável
-- For possível confirmar a visita
-
-# Estudante consulta corretores
-### Eu como estudante, quero encontrar um corretor para me auxiliar em minha busca por um imóvel.
-
-Considero essa estória atendida se:
-- For possível acessar uma página exibindo perfis de corretores cadastrados na plataforma
-- For possível visualizar as informações de cada um deles
-- For possível visualizar informações de contato de cada um deles
-- For possível iniciar um bate-papo com um corretor
-
+- For possível selecionar um imóvel e proceder com a reserva, indicando as datas de início e término da locação.
+- For possível gerenciar minhas visitas aos imóveis, incluindo agendar novas visitas, visualizar visitas agendadas e cancelar ou reagendar visitas existentes.
+- For possível iniciar um chat diretamente com o proprietário do imóvel para esclarecer dúvidas específicas ou discutir detalhes da locação antes de fazer a reserva.
+- For possível receber confirmação da reserva pendente de aprovação pelo proprietário, garantindo transparência e segurança no processo de locação.
 
 # Proprietário anuncia imóvel
 
