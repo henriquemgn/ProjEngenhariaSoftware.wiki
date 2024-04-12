@@ -24,6 +24,11 @@
 |----------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/7ecfeaf9-3865-483e-8587-708dce75c199)|
 
+| Estudante Reserva Anúncio |
+|---------------------------|
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/c6aeeff0-8703-4186-bf76-03222d5cf91c)|
+
+
 | Proprietário |
 |--------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/316e86b9-2452-4634-8e16-7154d360386f)|
