@@ -20,6 +20,9 @@
 |----------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/42f28194-3423-4867-92c0-8d87186615bc)|
 
+| Estudante Busca Anúncio |
+|----------------------|
+|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/7ecfeaf9-3865-483e-8587-708dce75c199)|
 
 | Proprietário |
 |--------------|
