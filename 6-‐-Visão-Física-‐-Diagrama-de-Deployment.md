@@ -1,3 +1,3 @@
 # Diagrama de Deployment
 
-![diagrama-deployment](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/1aabf98d-e094-4bfb-9a2d-ba9da9867d1b)
+![deployment](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/1e40154f-a3a2-4c53-9230-2797bcbf77bd)
