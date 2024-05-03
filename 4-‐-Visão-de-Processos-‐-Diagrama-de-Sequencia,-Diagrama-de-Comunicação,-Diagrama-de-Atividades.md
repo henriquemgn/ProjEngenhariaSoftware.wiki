@@ -2,23 +2,50 @@
 ***
 ## Diagrama de Sequencia
 
-| Diagrama do Corretor |
+| Agendar Visita |
 |----------------------|
-|![diagramaSequenciaCorretor](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/a0ec2f1a-fae6-41d4-b664-dcefa3006fcf) |
+|![agendarvisita](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/cf1ceea6-c14b-41d6-b697-13da1b3aceb3) |
 
-| Diagrama do Estudante |
+
+
+| Avaliar Imóvel |
 |-----------------------|
-|![diagramaSequenciaEstudante](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/b850e1d0-5f5e-47d5-9452-47faa3735a3b)|
+|![avaliarimovel](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/c8d5d7fb-6a77-426e-af71-67bcb2aee6d6)|
 
 
-| Diagrama do Proprietário |
+
+| Buscar Anúncio |
 |--------------------------|
-|![diagramaSequenciaProprietario](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/89ce9c73-6864-47b4-a0c8-5037537a6c95)|
+|![buscaranuncio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/c4f4db5e-0c43-4743-ba87-f837a2096085)|
+
+
+| Criar Anúncio |
+|--------------------------|
+|![criarnuncio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/700b8d1f-9828-4dc2-b91e-a537aa745f82)|
+
+
+| Gerenciar Assinatura |
+|--------------------------|
+|![gerenciar assinatura](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/830cdbc8-1a9d-4f13-af03-9f33ec3ba943)|
+
+
+
+| Gerenciar Imóvel |
+|--------------------------|
+|![gerenciarimovel](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/5aea9bac-eac6-4d71-a0f3-4cc32198c116)|
+
+
+| Reservar Anúncio |
+|--------------------------|
+|![reservaranuncio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/bac8c421-bea2-46ef-89bc-6c0b50c4bb8b)|
+
 
 ## Diagrama de Comunicação
+<!---
 | Estudante |
 |----------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/42f28194-3423-4867-92c0-8d87186615bc)|
+-->
 
 | Estudante Busca Anúncio |
 |----------------------|
@@ -28,7 +55,7 @@
 |---------------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/c6aeeff0-8703-4186-bf76-03222d5cf91c)|
 
-
+<!---
 | Proprietário |
 |--------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/316e86b9-2452-4634-8e16-7154d360386f)|
@@ -37,6 +64,7 @@
 | Corretor |
 |----------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/8f9fb1aa-7684-49c1-88a3-5d7ef3f9533a)|
+-->
 
 ***
 ## Diagrama de Atividades
