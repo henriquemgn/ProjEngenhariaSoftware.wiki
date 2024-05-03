@@ -47,6 +47,13 @@
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/42f28194-3423-4867-92c0-8d87186615bc)|
 -->
 
+| Estudante Avaliar Imóvel |
+|---------------------------|
+|![firefox_DmKN3XcAr1](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/6c740533-81cb-45f4-852d-c8cefd4a59d4)|
+
+
+
+
 | Estudante Busca Anúncio |
 |----------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/7ecfeaf9-3865-483e-8587-708dce75c199)|
