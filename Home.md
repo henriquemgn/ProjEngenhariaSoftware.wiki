@@ -35,6 +35,23 @@ Componentes do Grupo:
 - [X] Diagrama de Comunicação 
 - [X] Diagrama de Atividades
 - [X] Diagrama de Pacotes 
-- [X] Diagrama de Deployment
+- [X] Diagrama de Deployment  
+  
+## TG3
+### Planejamento do MVP Funcional com duas estórias e as tasks de desenvolvimento: 
+[Jira](https://imovelfacilmack.atlassian.net/jira/software/projects/IFM/boards/1)  
 
-## Backlog do Projeto no Jira
+
+### Arquitetura do MVP funcional em 4 camadas
+![camada4](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/50aeac57-eb60-4dd1-82a9-056c665aa195)  
+
+
+### Pipeline de Esteira 
+Disponível no [link](https://teamcity.gabsfrmarqs.boo) usando login ``imovelfacil`` e senha ``imovelfacil`` 
+![firefox_HZuWWBi6Tc](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/f0354dc4-f3d6-4490-9b73-421bc71e4f20)  
+
+
+### Video com a implementação, pipeline da esteira e funcionamento:
+https://youtu.be/-korViFXHCg  
+
+
