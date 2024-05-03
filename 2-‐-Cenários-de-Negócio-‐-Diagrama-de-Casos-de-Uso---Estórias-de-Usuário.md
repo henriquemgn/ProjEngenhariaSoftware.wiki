@@ -1,5 +1,6 @@
 # Diagrama de caso de uso
-![caso-de-uso-oficial drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/b38ad12d-fa88-43b9-b83f-495ad2e269d6)
+![caso-de-uso-revisado-oficial drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/99a4679d-c1ed-45a1-91ac-6fca5cad7358)
+
 
 
 
