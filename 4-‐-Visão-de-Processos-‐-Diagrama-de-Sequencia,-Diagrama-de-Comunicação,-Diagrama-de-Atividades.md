@@ -84,6 +84,10 @@
 |----------------------|
 |![Reservar Imovel drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/cff26e88-ad22-4963-94ee-19a0ca5b0ed4)|
 
+|Cliente se afilia a plataforma| 
+|----------------------|
+| ![Afiliar-se a plataforma drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/36439e77-6208-484e-8eaf-a95b731afe19)|
+
 | Estudante Agenda Visita | Proprietário Cria Anúncio |
 |----------------------|-----------------------|
 |![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/edf42363-221e-4dec-a52e-2f9451fa1859)|![image](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/32944009/0e175ebb-045f-48e6-8477-d1d67fbb6318)|
