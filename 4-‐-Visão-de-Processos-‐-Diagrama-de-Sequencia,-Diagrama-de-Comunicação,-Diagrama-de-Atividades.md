@@ -76,10 +76,13 @@
 ***
 ## Diagrama de Atividades
 
-| Cliente Busca Imóvel|
-|-------------------------------------------------|
-|![Buscar Anuncio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/ad844dac-5aca-457e-83df-d28e9fe892a4)
+| Cliente Busca Imóvel |
+|----------------------|
+|![Buscar Anuncio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/ad844dac-5aca-457e-83df-d28e9fe892a4)|
 
+|Estudante Reserva Imóvel| 
+|----------------------|
+|![Reservar Imovel drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/cff26e88-ad22-4963-94ee-19a0ca5b0ed4)|
 
 | Estudante Agenda Visita | Proprietário Cria Anúncio |
 |----------------------|-----------------------|
