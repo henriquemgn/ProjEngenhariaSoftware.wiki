@@ -54,4 +54,22 @@ Disponível no [link](https://teamcity.gabsfrmarqs.boo) usando login ``imovelfac
 ### Video com a implementação, pipeline da esteira e funcionamento:
 https://youtu.be/-korViFXHCg  
 
+## TG4
+### Planejamento do MVP Funcional com duas estórias e as tasks de desenvolvimento (COLOCAR LINK): 
+[Trello](https://imovelfacilmack.atlassian.net/jira/software/projects/IFM/boards/1)  
+
+
+### Arquitetura do MVP funcional em 4 camadas
+![camada4](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/44da57dc-54ad-4302-b5ea-c90160adcc27)
+  
+
+
+### Pipeline de Esteira 
+Disponível no [link](https://teamcity.gabsfrmarqs.boo) usando login ``imovelfacil`` e senha ``imovelfacil`` 
+
+![firefox_GJfOIcys4a](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/38442814/de79e4e0-d6b8-4340-be8a-275c254799b8)
+
+
+### Video com a implementação, pipeline da esteira e funcionamento:
+https://www.youtube.com/watch?v=NxHUwHiFaaQ&feature=youtu.be
 
