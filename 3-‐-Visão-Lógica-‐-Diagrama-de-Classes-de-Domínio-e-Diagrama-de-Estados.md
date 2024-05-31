@@ -1,5 +1,5 @@
 # Diagrama de Classes
-![diagrama-classe-final drawio](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/22e54d4c-0602-4054-9edd-a2ec1abfce19)
+![diagrama-classe-final](https://github.com/henriquemgn/ProjEngenhariaSoftware/assets/53542574/270910cd-68fd-458d-83b0-762b9c36c3bc)
 
 
 
